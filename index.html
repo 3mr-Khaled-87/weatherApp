@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App </title>
+    <link rel="website icon" href="assets/images/Icon.png">
+    <link rel="stylesheet" href="styles/css/normalize.css">
+    <link rel="stylesheet" href="styles/css/style.css">
+</head>
+<body>
+
+    <div class="weather-splash">
+        <h1 class="weather-title">Weather App</h1>
+
+        <div class="weather-icon sun"></div>
+        <div class="weather-icon rain"></div>
+        <div class="weather-icon snow"></div>
+        <div class="weather-icon moon"></div>
+        <div class="weather-icon storm"></div>
+        <div class="weather-icon fog"></div>
+        <div class="weather-icon rainbow"></div>
+        <div class="weather-icon cloud"></div>
+    </div>
+
+
+
+    <div id="weather-space">
+        <div class="form container">
+            <div class="row">
+                <input type="text" id="cityInput" placeholder="City Name...">
+                <button id="getWeatherBtn" ><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+
+
+        <div id="weather-details">
+            <div id="img" >
+                
+            </div>
+    
+            <div id="temp-name">
+                <h1 class="temp-deg"></h1>
+                <h1 class="name"></h1>
+            </div>
+            <div id="moreDetails" >
+                <div class="container ">
+                    <img src="assets/images/wind.png" alt="">
+                    <div class="details">
+                        <h4 class="wind-speed"></h4>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+                
+                <div class="container left ">
+                    <img src="assets/images/humidity.png" alt="">
+                    <div class="details">
+                        <h4 class="humidity"></h4>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    
+
+
+
+    <script src="script-files/script.js"></script>
+    <script src="script-files/js/all.min.js"></script>
+    <script src="script-files/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
